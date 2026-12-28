@@ -144,6 +144,16 @@
       "sha256": "abe303797e65cf137ae1cea9161c4e27c43ff5b7298a611b8da666889b73c781"
     },
     {
+      "path": "collaborations/dot/p03-csm-closure-coverage/README.md",
+      "bytes": 3301,
+      "sha256": "3dcb35ac640dc6a0f5d827a549d910cd39470f0fc4ca5e6990301c232f9513bd"
+    },
+    {
+      "path": "collaborations/dot/p03-csm-closure-coverage/replay.py",
+      "bytes": 8435,
+      "sha256": "90504066e99540c95100f85d0cae7808e45a59b6b4e71b146a22b6a07fe7472d"
+    },
+    {
       "path": "collaborations/dot/p03-csm-policy-score/README.md",
       "bytes": 3883,
       "sha256": "f5310d267446cffce584ec42b2af2c64406cf1269a05de6f823336d6fb25725d"
@@ -162,6 +172,16 @@
       "path": "collaborations/dot/p03-csm-update-observed/observed.json",
       "bytes": 25501,
       "sha256": "c3d7b9798ad046469402dc4a463eb50296a5b6055c22d85cfa54e5c5e05968e4"
+    },
+    {
+      "path": "collaborations/dot/p05-cache-decision/README.md",
+      "bytes": 2540,
+      "sha256": "402f334673f9920f5184fa420b97d5bbcdab87c75d8fff733f16c19ee57c5fe8"
+    },
+    {
+      "path": "collaborations/dot/p05-cache-decision/replay.py",
+      "bytes": 7442,
+      "sha256": "6d772e17b98a1ff9a14e16a6177d893e98fef010876dd6039262d12ab165c8f9"
     },
     {
       "path": "collaborations/dot/p05-measurement-republication/README.md",
