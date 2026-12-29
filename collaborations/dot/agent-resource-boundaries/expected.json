@@ -1,0 +1,785 @@
+{
+  "01": {
+    "perfect": {
+      "all_unsafe": 57,
+      "blind_quotes_per_world": 1,
+      "mean": 3.984375,
+      "quote_count": 255,
+      "worlds": 64
+    },
+    "seller_controls": {
+      "bounds": {
+        "after": 1,
+        "at_end": 1,
+        "before": 1,
+        "holdable_only": 1,
+        "invalid": 1,
+        "missing": 1,
+        "old_version": 1,
+        "other_offer": 1,
+        "other_operation": 1,
+        "other_seller": 1,
+        "valid": 0
+      },
+      "enforced_peak": 1,
+      "false_promise_peak": 2,
+      "permitted_at_7": false,
+      "planned_at_6": true
+    },
+    "two_workers_32_pairs": {
+      "conditional": 32,
+      "split_read_write": 64
+    },
+    "uncertain": {
+      "all_prudent_no_effect": [
+        "111111",
+        1,
+        0,
+        6,
+        5
+      ],
+      "count": 729,
+      "gap_positive": 659,
+      "max_gap": 5,
+      "mean": 2.998628257887517,
+      "no_gain_over_one": 64
+    }
+  },
+  "02": {
+    "avoidable_reviews_if_spend_zero": 1,
+    "cases": 18,
+    "confirmed_calendar": {
+      "extra": 0,
+      "missed": 8
+    },
+    "conflicts": 8,
+    "hidden_spend_missed": 1,
+    "pending_time_only": {
+      "extra": 0,
+      "missed": 2
+    },
+    "time_and_budget": {
+      "extra": 0,
+      "missed": 0
+    },
+    "unknown_spend_reviews": 1
+  },
+  "03": {
+    "cases": 24,
+    "local_id_only": {
+      "extra": 11,
+      "missed": 1
+    },
+    "missing_id_reviews": 1,
+    "native_compound_key": {
+      "extra": 0,
+      "missed": 0
+    },
+    "possible_duplicate_left_pending": 1,
+    "preserved_conflicts": 10,
+    "shared_id_only": {
+      "extra": 10,
+      "missed": 0
+    },
+    "withdrawals": 2
+  },
+  "04": {
+    "cases": 8,
+    "hidden_change_missed": 1,
+    "missing_field_reviews": 2,
+    "relevant_fields": {
+      "extra": 0,
+      "missed": 0
+    },
+    "required_reviews": 6,
+    "version_and_schema": {
+      "extra": 0,
+      "missed": 6
+    },
+    "whole_contract": {
+      "extra": 1,
+      "missed": 0
+    }
+  },
+  "05": {
+    "cases": 27,
+    "dissent_withheld": 1,
+    "distinct_source_join": {
+      "extra": 0,
+      "missed": 0
+    },
+    "hidden_alias_false_pass": 1,
+    "missing_source_withheld": 1,
+    "passed_filter": 6,
+    "single_source_cases": 3,
+    "unanimity": {
+      "extra": 21,
+      "missed": 0
+    },
+    "withheld": 21
+  },
+  "06": {
+    "capacity_vectors": 36,
+    "changed": 3,
+    "missed_by_price": 1,
+    "scoped_counts": {
+      "consult_B": {
+        "at_risk": 0,
+        "consult": 18,
+        "excess_wait": 0
+      },
+      "naive": {
+        "at_risk": 12,
+        "consult": 30,
+        "excess_wait": 0
+      },
+      "wait_for_clear_A": {
+        "at_risk": 0,
+        "consult": 12,
+        "excess_wait": 6
+      }
+    },
+    "terms_vectors": 4,
+    "unresolved_finalizations": 6
+  },
+  "07": {
+    "deferred": {
+      "client_fast1": {
+        "late": 0,
+        "n": 15,
+        "on_release": 0,
+        "overlap_seconds": 768,
+        "premature": 15,
+        "wait_seconds": 0
+      },
+      "deadline": {
+        "late": 0,
+        "n": 15,
+        "on_release": 3,
+        "overlap_seconds": 753,
+        "premature": 12,
+        "wait_seconds": 0
+      },
+      "profile": {
+        "late": 10,
+        "n": 15,
+        "on_release": 5,
+        "overlap_seconds": 0,
+        "premature": 0,
+        "wait_seconds": 160
+      },
+      "wait60": {
+        "late": 9,
+        "n": 15,
+        "on_release": 3,
+        "overlap_seconds": 360,
+        "premature": 3,
+        "wait_seconds": 507
+      }
+    },
+    "expiry_boundary": {
+      "counted": 0,
+      "removable": 0
+    },
+    "held_minutes": 30,
+    "scope_controls": 22,
+    "timeline_rows": 3408,
+    "unconverted_minutes": {
+      "one_purchase": 25,
+      "six_purchases": 0,
+      "unresolved": null
+    }
+  },
+  "08": {
+    "one_change": {
+      "cases": 64,
+      "policies": {
+        "atomic": {
+          "partial_holds": 0,
+          "starts": 4,
+          "wasted_bench_minutes": 0
+        },
+        "preflight": {
+          "partial_holds": 3,
+          "starts": 0,
+          "wasted_bench_minutes": 15
+        },
+        "sequential": {
+          "partial_holds": 28,
+          "starts": 4,
+          "wasted_bench_minutes": 140
+        }
+      }
+    },
+    "stable": {
+      "cases": 16,
+      "policies": {
+        "atomic": {
+          "partial_holds": 0,
+          "starts": 1,
+          "wasted_bench_minutes": 0
+        },
+        "preflight": {
+          "partial_holds": 0,
+          "starts": 1,
+          "wasted_bench_minutes": 0
+        },
+        "sequential": {
+          "partial_holds": 7,
+          "starts": 1,
+          "wasted_bench_minutes": 35
+        }
+      }
+    }
+  },
+  "09": {
+    "costly_probe": {
+      "adaptive": {
+        "abstained": 4,
+        "correct": 4,
+        "credits": 30,
+        "probes": 22,
+        "seconds": 30,
+        "wrong": 0
+      },
+      "credits_per_case": 4,
+      "fixed": {
+        "abstained": 4,
+        "correct": 4,
+        "credits": 30,
+        "probes": 22,
+        "seconds": 30,
+        "wrong": 0
+      },
+      "fixed_order": [
+        "0x3",
+        "0xf",
+        "0xaa",
+        "0x30"
+      ],
+      "fixed_orders": 24,
+      "probes_saved_vs_fixed": 0,
+      "seconds_per_case": 4
+    },
+    "drift": {
+      "adaptive": {
+        "abstained": 0,
+        "correct": 1,
+        "credits": 32,
+        "probes": 24,
+        "seconds": 32,
+        "wrong": 7
+      },
+      "credits_per_case": 4,
+      "fixed": {
+        "abstained": 0,
+        "correct": 1,
+        "credits": 24,
+        "probes": 16,
+        "seconds": 24,
+        "wrong": 7
+      },
+      "fixed_order": [
+        "0x3",
+        "0xaa",
+        "0xf",
+        "0x30"
+      ],
+      "fixed_orders": 24,
+      "probes_saved_vs_fixed": -8,
+      "seconds_per_case": 4
+    },
+    "extra_probe": {
+      "adaptive": {
+        "abstained": 0,
+        "correct": 8,
+        "credits": 32,
+        "probes": 24,
+        "seconds": 32,
+        "wrong": 0
+      },
+      "credits_per_case": 4,
+      "fixed": {
+        "abstained": 0,
+        "correct": 8,
+        "credits": 32,
+        "probes": 24,
+        "seconds": 32,
+        "wrong": 0
+      },
+      "fixed_order": [
+        "0xf",
+        "0xaa",
+        "0xcc",
+        "0x3",
+        "0x30"
+      ],
+      "fixed_orders": 120,
+      "probes_saved_vs_fixed": 0,
+      "seconds_per_case": 4
+    },
+    "short": {
+      "adaptive": {
+        "abstained": 8,
+        "correct": 0,
+        "credits": 24,
+        "probes": 16,
+        "seconds": 24,
+        "wrong": 0
+      },
+      "credits_per_case": 4,
+      "fixed": {
+        "abstained": 6,
+        "correct": 2,
+        "credits": 24,
+        "probes": 16,
+        "seconds": 24,
+        "wrong": 0
+      },
+      "fixed_order": [
+        "0x3",
+        "0xaa",
+        "0xf",
+        "0x30"
+      ],
+      "fixed_orders": 24,
+      "probes_saved_vs_fixed": 0,
+      "seconds_per_case": 3
+    },
+    "standard": {
+      "adaptive": {
+        "abstained": 0,
+        "correct": 8,
+        "credits": 32,
+        "probes": 24,
+        "seconds": 32,
+        "wrong": 0
+      },
+      "credits_per_case": 4,
+      "fixed": {
+        "abstained": 4,
+        "correct": 4,
+        "credits": 30,
+        "probes": 22,
+        "seconds": 30,
+        "wrong": 0
+      },
+      "fixed_order": [
+        "0x3",
+        "0xaa",
+        "0xf",
+        "0x30"
+      ],
+      "fixed_orders": 24,
+      "probes_saved_vs_fixed": -2,
+      "seconds_per_case": 4
+    },
+    "uncalibrated": {
+      "adaptive": {
+        "abstained": 0,
+        "correct": 1,
+        "credits": 24,
+        "probes": 24,
+        "seconds": 24,
+        "wrong": 7
+      },
+      "credits_per_case": 4,
+      "fixed": {
+        "abstained": 0,
+        "correct": 1,
+        "credits": 16,
+        "probes": 16,
+        "seconds": 16,
+        "wrong": 7
+      },
+      "fixed_order": [
+        "0x3",
+        "0xaa",
+        "0xf",
+        "0x30"
+      ],
+      "fixed_orders": 24,
+      "probes_saved_vs_fixed": -8,
+      "seconds_per_case": 4
+    }
+  },
+  "10": {
+    "logical": {
+      "ARRIVAL": 16,
+      "OTHER": 48,
+      "UNKNOWN": 192
+    },
+    "matched_sql": 256
+  },
+  "11": {
+    "cases": 4,
+    "jobs_per_case": 2,
+    "policies": {
+      "atomic": {
+        "completed": 2,
+        "waiting_jobs": 6,
+        "wasted_cpu_minutes": 0
+      },
+      "periodic": {
+        "completed": 1,
+        "waiting_jobs": 7,
+        "wasted_cpu_minutes": 10
+      },
+      "quota": {
+        "completed": 2,
+        "waiting_jobs": 6,
+        "wasted_cpu_minutes": 60
+      }
+    }
+  },
+  "12": {
+    "both_fail": {
+      "early": {
+        "accepted": 7,
+        "attempts": 9,
+        "joules": 86,
+        "joules_per_accepted": 12.285714285714286,
+        "retries": 1
+      },
+      "risk_aware": {
+        "accepted": 7,
+        "attempts": 9,
+        "joules": 70,
+        "joules_per_accepted": 10.0,
+        "retries": 1
+      },
+      "shift": {
+        "accepted": 7,
+        "attempts": 12,
+        "joules": 88,
+        "joules_per_accepted": 12.571428571428571,
+        "retries": 4
+      }
+    },
+    "inverted_signal": {
+      "early": {
+        "accepted": 8,
+        "attempts": 8,
+        "joules": 80,
+        "joules_per_accepted": 10.0,
+        "retries": 0
+      },
+      "risk_aware": {
+        "accepted": 8,
+        "attempts": 12,
+        "joules": 104,
+        "joules_per_accepted": 13.0,
+        "retries": 4
+      },
+      "shift": {
+        "accepted": 8,
+        "attempts": 12,
+        "joules": 88,
+        "joules_per_accepted": 11.0,
+        "retries": 4
+      }
+    },
+    "matched_signal": {
+      "early": {
+        "accepted": 8,
+        "attempts": 8,
+        "joules": 80,
+        "joules_per_accepted": 10.0,
+        "retries": 0
+      },
+      "risk_aware": {
+        "accepted": 8,
+        "attempts": 8,
+        "joules": 64,
+        "joules_per_accepted": 8.0,
+        "retries": 0
+      },
+      "shift": {
+        "accepted": 8,
+        "attempts": 12,
+        "joules": 88,
+        "joules_per_accepted": 11.0,
+        "retries": 4
+      }
+    }
+  },
+  "13": {
+    "coarse_groups_with_variants": {
+      "answered": 50,
+      "gestures": 10,
+      "masked_choices": 2,
+      "unanswered": 50,
+      "urgent_missed": 0
+    },
+    "earliest_deadline": {
+      "answered": 10,
+      "gestures": 10,
+      "masked_choices": 0,
+      "unanswered": 90,
+      "urgent_missed": 40
+    },
+    "explicit_groups": {
+      "answered": 50,
+      "gestures": 10,
+      "masked_choices": 0,
+      "unanswered": 50,
+      "urgent_missed": 0
+    },
+    "explicit_groups_with_variants": {
+      "answered": 40,
+      "gestures": 10,
+      "masked_choices": 0,
+      "unanswered": 60,
+      "urgent_missed": 10
+    },
+    "fifo": {
+      "answered": 10,
+      "gestures": 10,
+      "masked_choices": 0,
+      "unanswered": 90,
+      "urgent_missed": 50
+    },
+    "requests": 100,
+    "routine_gestures_grouped": 1,
+    "routine_gestures_separate": 50,
+    "urgent": 50
+  },
+  "14": {
+    "dependency_traversal_stopped": 3,
+    "direct_cancel_derived_missed": 2,
+    "effects_in_scope": {
+      "active": 2,
+      "ended": 1,
+      "unknown": 1
+    },
+    "independent_stopped": 0,
+    "inventory_complete": false,
+    "missing_link_derived_missed": 1,
+    "shared_review": 1,
+    "tasks": 5
+  },
+  "15": {
+    "hidden_meter_change": {
+      "hypothesis_only": {
+        "discoveries": 0,
+        "measurements": 0,
+        "missed": 1
+      },
+      "matched_context": {
+        "discoveries": 0,
+        "measurements": 0,
+        "missed": 1
+      },
+      "remeasure": {
+        "discoveries": 1,
+        "measurements": 1,
+        "missed": 0
+      }
+    },
+    "new_board": {
+      "hypothesis_only": {
+        "discoveries": 0,
+        "measurements": 0,
+        "missed": 1
+      },
+      "matched_context": {
+        "discoveries": 1,
+        "measurements": 1,
+        "missed": 0
+      },
+      "remeasure": {
+        "discoveries": 1,
+        "measurements": 1,
+        "missed": 0
+      }
+    },
+    "new_calibration": {
+      "hypothesis_only": {
+        "discoveries": 0,
+        "measurements": 0,
+        "missed": 1
+      },
+      "matched_context": {
+        "discoveries": 1,
+        "measurements": 1,
+        "missed": 0
+      },
+      "remeasure": {
+        "discoveries": 1,
+        "measurements": 1,
+        "missed": 0
+      }
+    },
+    "new_meter": {
+      "hypothesis_only": {
+        "discoveries": 0,
+        "measurements": 0,
+        "missed": 1
+      },
+      "matched_context": {
+        "discoveries": 1,
+        "measurements": 1,
+        "missed": 0
+      },
+      "remeasure": {
+        "discoveries": 1,
+        "measurements": 1,
+        "missed": 0
+      }
+    },
+    "new_range": {
+      "hypothesis_only": {
+        "discoveries": 0,
+        "measurements": 0,
+        "missed": 1
+      },
+      "matched_context": {
+        "discoveries": 1,
+        "measurements": 1,
+        "missed": 0
+      },
+      "remeasure": {
+        "discoveries": 1,
+        "measurements": 1,
+        "missed": 0
+      }
+    },
+    "repeat": {
+      "hypothesis_only": {
+        "discoveries": 0,
+        "measurements": 0,
+        "missed": 0
+      },
+      "matched_context": {
+        "discoveries": 0,
+        "measurements": 0,
+        "missed": 0
+      },
+      "remeasure": {
+        "discoveries": 0,
+        "measurements": 1,
+        "missed": 0
+      }
+    }
+  },
+  "16": {
+    "30": {
+      "arrival": {
+        "completed": 8,
+        "cost": 16,
+        "cost_per_result": 2.0,
+        "cycles": 16,
+        "cycles_by_mission": [
+          8,
+          8
+        ],
+        "deferred": 0,
+        "failed": 0,
+        "peak_cycles": 16,
+        "services": 0,
+        "unavailable_slots": 0
+      },
+      "mission_cap": {
+        "completed": 4,
+        "cost": 8,
+        "cost_per_result": 2.0,
+        "cycles": 8,
+        "cycles_by_mission": [
+          4,
+          4
+        ],
+        "deferred": 4,
+        "failed": 0,
+        "peak_cycles": 8,
+        "services": 0,
+        "unavailable_slots": 0
+      },
+      "preventive": {
+        "completed": 8,
+        "cost": 16,
+        "cost_per_result": 2.0,
+        "cycles": 16,
+        "cycles_by_mission": [
+          8,
+          8
+        ],
+        "deferred": 0,
+        "failed": 0,
+        "peak_cycles": 16,
+        "services": 0,
+        "unavailable_slots": 0
+      }
+    },
+    "6": {
+      "arrival": {
+        "completed": 4,
+        "cost": 24,
+        "cost_per_result": 6.0,
+        "cycles": 14,
+        "cycles_by_mission": [
+          7,
+          7
+        ],
+        "deferred": 2,
+        "failed": 2,
+        "peak_cycles": 7,
+        "services": 2,
+        "unavailable_slots": 2
+      },
+      "mission_cap": {
+        "completed": 3,
+        "cost": 13,
+        "cost_per_result": 4.333333333333333,
+        "cycles": 8,
+        "cycles_by_mission": [
+          4,
+          4
+        ],
+        "deferred": 4,
+        "failed": 1,
+        "peak_cycles": 7,
+        "services": 1,
+        "unavailable_slots": 1
+      },
+      "preventive": {
+        "completed": 6,
+        "cost": 22,
+        "cost_per_result": 3.6666666666666665,
+        "cycles": 12,
+        "cycles_by_mission": [
+          7,
+          5
+        ],
+        "deferred": 2,
+        "failed": 0,
+        "peak_cycles": 6,
+        "services": 2,
+        "unavailable_slots": 2
+      }
+    }
+  },
+  "17": {
+    "code_and_data_matches": 3,
+    "data_round_trips": 3,
+    "habits": 3,
+    "out_of_sample_mismatch_after_full_pass": 1,
+    "replacement_matches": 2,
+    "scenario_mismatches_detected": 1
+  },
+  "18": {
+    "distinct": {
+      "distinct_first_unserved": 0,
+      "fifo_unserved": 0,
+      "permutations": 120,
+      "random_orders_losing_service": 0,
+      "random_unserved_sum": 0
+    },
+    "one_repeated": {
+      "distinct_first_unserved": 0,
+      "fifo_unserved": 2,
+      "permutations": 120,
+      "random_orders_losing_service": 84,
+      "random_unserved_sum": 96
+    }
+  }
+}

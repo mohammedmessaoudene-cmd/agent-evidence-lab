@@ -45,13 +45,83 @@
     },
     {
       "path": "README.md",
-      "bytes": 6371,
-      "sha256": "7c01e1cb949fda52ef96acf9c15d608854ede98168f5caeee1e8d3a915601be5"
+      "bytes": 6713,
+      "sha256": "ec5cc18333de92241383a9f5d712829b5ce12afc4cb91236a23f90af488c2484"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
       "bytes": 2480,
       "sha256": "2de6e25c83955efa10d2674e860777742b321f119a39132b10cde6902b7c1ee6"
+    },
+    {
+      "path": "collaborations/dot/agent-resource-boundaries/BENCH.md",
+      "bytes": 8003,
+      "sha256": "c9f4bd4d27dd561e93b53fe9ebd11509d012e22808d010e7e7b5fb4d13a903ef"
+    },
+    {
+      "path": "collaborations/dot/agent-resource-boundaries/CAPACITY.md",
+      "bytes": 7654,
+      "sha256": "46096363381882f80c2ee0d4022eeec776eb9278d1952eb627e64eb82491d9aa"
+    },
+    {
+      "path": "collaborations/dot/agent-resource-boundaries/CITATION.cff",
+      "bytes": 599,
+      "sha256": "f73bc1bd400d4825b82045c833552a1ecdd9f37591fd8839f5f818449754c923"
+    },
+    {
+      "path": "collaborations/dot/agent-resource-boundaries/COORDINATION.md",
+      "bytes": 6755,
+      "sha256": "290e93a8d260c779259ecfea1d932d14eccd1ca49a9dd1c543e4c2f1f2baa8bb"
+    },
+    {
+      "path": "collaborations/dot/agent-resource-boundaries/LICENSE",
+      "bytes": 1077,
+      "sha256": "c3ae75209c90a84492d3ecdf1e20cec31078c093d401fce0d5e1b665b26b284e"
+    },
+    {
+      "path": "collaborations/dot/agent-resource-boundaries/LIRE.md",
+      "bytes": 2103,
+      "sha256": "d19d9eef56f99bad5a0e259ae056e8f832ba542365a282c478aedbb31f049ee0"
+    },
+    {
+      "path": "collaborations/dot/agent-resource-boundaries/README.md",
+      "bytes": 3471,
+      "sha256": "1b81e19f7c4adc7225b29d17565ea9154ee03afe030137116755c3269bb0a444"
+    },
+    {
+      "path": "collaborations/dot/agent-resource-boundaries/ROADMAP.md",
+      "bytes": 5647,
+      "sha256": "8df2cd72953ff668d880739dfe9ff802834f6765d8e7638e667faafa09dd3573"
+    },
+    {
+      "path": "collaborations/dot/agent-resource-boundaries/bench.py",
+      "bytes": 11674,
+      "sha256": "61caaf9d1f8b16e4508c6636b38d6784efa3d94158b875bb3dfdb80ae991b361"
+    },
+    {
+      "path": "collaborations/dot/agent-resource-boundaries/capacity.py",
+      "bytes": 21112,
+      "sha256": "e91af2cdc041d6e717224796999b39335689e4003d34ed53a7086c6eb1c99d4e"
+    },
+    {
+      "path": "collaborations/dot/agent-resource-boundaries/coordination.py",
+      "bytes": 13654,
+      "sha256": "89f6a8ff38a852e6844e6c054efe8a662a0de30e955d9785968548921b48819f"
+    },
+    {
+      "path": "collaborations/dot/agent-resource-boundaries/expected.json",
+      "bytes": 16057,
+      "sha256": "caa6980278ec0f18276af7d8c2ab5d5d69e16974874c8b21251ee3be63caa8de"
+    },
+    {
+      "path": "collaborations/dot/agent-resource-boundaries/run.py",
+      "bytes": 2275,
+      "sha256": "60ff6621eb66a2a28d6deef09fe1497a2659d64e063de06647c9dcd576e6ed18"
+    },
+    {
+      "path": "collaborations/dot/agent-resource-boundaries/simulator.html",
+      "bytes": 6074,
+      "sha256": "729674e74623172ba6276d601863905aa22c1f4b79cd2fa7a62b493b3348dcd9"
     },
     {
       "path": "collaborations/dot/p01-lost-reply-and-restart/LICENSE",

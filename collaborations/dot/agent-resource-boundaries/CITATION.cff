@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite this software and specify the version used."
+title: "Agent Resource Boundaries: 18 Reproducible Experiments on Shared Capacity, Human Oversight and Test Benches"
+type: software
+authors:
+  - family-names: "Messaoudene"
+    given-names: "Mohammed"
+    orcid: "https://orcid.org/0009-0007-4665-2548"
+version: "1.0.0"
+date-released: 2026-12-29
+license: MIT
+repository-code: "https://github.com/mohammedmessaoudene-cmd/agent-evidence-lab"
+url: "https://github.com/mohammedmessaoudene-cmd/agent-evidence-lab/tree/main/collaborations/dot/agent-resource-boundaries"

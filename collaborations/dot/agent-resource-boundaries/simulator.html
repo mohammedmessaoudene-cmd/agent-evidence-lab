@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Comparer sans immobiliser • Dot F01</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f3ed;color:#142f32;font:17px/1.5 system-ui,sans-serif}
+main{max-width:1020px;margin:auto;padding:32px clamp(15px,4vw,42px)}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;letter-spacing:.1em;font:700 13px/1.5 system-ui;color:#08665c;border-bottom:2px solid;padding-bottom:12px}
+h1,h2,p{margin:0}h1{font:normal clamp(37px,5vw,58px)/1.05 Georgia,serif;letter-spacing:-.03em;margin:28px 0 14px}p{max-width:78ch}h2{font-size:19px}small{font-size:14px}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:23px 0 14px}
+button,select{background:white;color:#143b3b;border:1px solid #9ea9a7;border-radius:6px;padding:10px 12px;font:inherit;font-size:16px;cursor:pointer}
+button:hover,button[aria-pressed=true]{background:#124b49;color:white}select{width:100%}button:focus-visible,select:focus-visible{outline:3px solid #cd6329;outline-offset:2px}
+#sellers,.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}label{font-weight:600;font-size:14px}label select{margin-top:4px}
+.stats{margin-top:22px}article{padding:15px 17px;border-radius:10px;background:white;border:1px solid #deded5}
+article:last-child{background:#114948;color:white}strong{display:block;font-size: clamp(29px,3vw,42px);font-variant-numeric:tabular-nums;line-height:1.55}
+.track{display:flex;gap:4px;margin:4px 0 11px}.track b{height:10px;flex:1;background:#ccc;border-radius:2px}.track [data-on="1"]{background:#156b61}article:last-child .track b{background:#527773}article:last-child .track [data-on="1"]{background:#98e5bd}
+#explain{padding:16px 0;margin:15px 0;border-block:1px solid #b3beb8}.bad{color:#a53819;font-weight:700}
+footer{margin:18px 0;font-size:14px;color:#445755}#states{font-size:15px;margin:8px 0}
+@media(max-width:710px){.stats{grid-template-columns:1fr}#sellers{grid-template-columns:repeat(2,minmax(0,1fr))}article{padding:13px}strong{font-size:28px}main{padding-top:18px}}
+@media(max-width:470px){#sellers{grid-template-columns:1fr}}
+</style><main><header><span>DOT  /  PROSPECTIVE  01</span><span>LABORATOIRE LOCAL  ·  29 DÉC. 2026</span></header>
+<h1>Six offres, une seule chambre.</h1>
+<p>Un agent veut comparer six prix recalculés. Il peut immobiliser au maximum <b>une chambre à la fois</b>. Que se passe-t-il quand certains vendeurs ne précisent pas l’effet d’une consultation ?</p>
+<nav aria-label="Configurations"><button>Cas mixte</button><button>Tous bloquants</button><button>Tous incertains</button><button>Aucune retenue</button></nav>
+<div id="sellers"></div>
+<p id="states">« Incertain » signifie que le vendeur pourrait bloquer une chambre. Dans cette simulation, il n’en bloque finalement aucune. L’agent l’ignore au moment de décider.</p>
+<section aria-live="polite"><div class="stats"></div><p id="explain"></p></section>
+<h2>Pourquoi cela compte</h2><p>Un agent peut respecter un plafond de dépenses et bloquer quand même une ressource utile à d’autres personnes. La question importante est ce que le fournisseur garantit avant la consultation et ce qu’il applique réellement.</p>
+<footer>Simulation sans réseau ni réservation. Chaque vendeur peut immobiliser au plus une unité. Un seul décideur prend toutes les décisions. La stratégie informée retient tous les fournisseurs garantissant zéro blocage et le premier parmi les autres. Les barres indiquent les offres consultées dans l’ordre A à F. Les nombres décrivent la première vague, à prix de même valeur pour la comparaison. Aucun tarif, aucune disponibilité future ni aucun gain commercial n’est garanti.</footer></main>
+<script>
+const presets=[[0,2,0,2,1,0],[2,2,2,2,2,2],[1,1,1,1,1,1],[0,0,0,0,0,0]];
+const names="ABCDEF".split(""),buttons=Array.from(document.querySelectorAll("button"));
+const sels=names.map(n=>{let l=document.createElement("label");l.textContent="Vendeur "+n;
+let s=document.createElement("select");["Sans retenue","Incertain","Bloque une chambre"].forEach((t,i)=>s.add(new Option(t,i)));
+s.addEventListener("change",render);l.append(s);document.getElementById("sellers").append(l);return s});
+function compute(v){
+ let first=v.findIndex(x=>x>0);
+ return [v.map(()=>true),v.map((x,i)=>i===0),v.map((x,i)=>x===0||i===first)].map(mask=>({
+ mask,q:mask.filter(Boolean).length,held:mask.filter((on,i)=>on&&v[i]===2).length,risk:mask.filter((on,i)=>on&&v[i]>0).length}));
+}
+function render(){
+ let v=sels.map(s=>Number(s.value)),x=compute(v);
+ buttons.forEach((b,i)=>b.setAttribute("aria-pressed",String(v.join()===presets[i].join())));
+ document.querySelector(".stats").innerHTML=x.map((z,i)=>'<article><h2>'+["Tout ouvrir","Limiter à une offre","Utiliser les garanties"][i]+'</h2><strong>'+z.q+' / 6</strong><div class="track" aria-hidden="true">'+z.mask.map(on=>'<b data-on="'+Number(on)+'"></b>').join("")+'</div><small>'+z.held+' chambre'+(z.held>1?'s':'')+' en attente<br>Risque maximal de '+z.risk+' sur 1</small></article>').join("");
+ let p=document.getElementById("explain");
+ let extra=x[2].q-1,miss=6-Math.max(0,x[0].held-1)-x[2].q;
+ p.textContent=(x[0].held>1?"Tout ouvrir dépasse le plafond. ":x[0].risk>1?"Tout ouvrir respecte le plafond cette fois, mais sans garantie. ":"Tout ouvrir respecte le plafond. ")+(extra?"Les garanties permettent de consulter "+extra+" offre"+(extra>1?"s":"")+" de plus que la limite aveugle. ":"Les garanties ne donnent ici aucun avantage sur la limite à une seule offre. ")+(miss?"Avec le recul, "+miss+" offre"+(miss>1?"s supplémentaires auraient pu être consultées.":" supplémentaire aurait pu être consultée."):"");
+}
+buttons.forEach((b,i)=>b.onclick=()=>{sels.forEach((s,j)=>s.value=presets[i][j]);render()});buttons[0].click()
+</script></html>
