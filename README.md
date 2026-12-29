@@ -1,8 +1,12 @@
 # Agent Evidence Lab
 
-Six small research packages for inspecting what an agent integration actually establishes: memory recovery, correction tracking, verifier behavior, uncertain costs, test dossiers, and mission handoff.
+Six original research packages for inspecting what an agent integration actually establishes: memory recovery, correction tracking, verifier behavior, uncertain costs, test dossiers, and mission handoff.
 
 The useful output is a reproducible case, a test proposal, or a clearly bounded negative result. These packages do not establish a new protocol, superior optimizer, production reliability, market demand, or upstream adoption. The cases were selected to examine particular failure modes; their pass counts are not representative benchmark scores.
+
+## Agent Resource Boundaries
+
+[Run 18 offline experiments](collaborations/dot/agent-resource-boundaries/README.md) on shared inventory, human review, robot destinations and electronic test benches. The package includes a French simulator, a dated research agenda and reproducible synthetic results. Python 3.11 with SQLite is sufficient.
 
 ## Start with a question
 
