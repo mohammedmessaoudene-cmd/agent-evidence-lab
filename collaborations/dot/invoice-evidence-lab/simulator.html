@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Que peut confirmer l’assistant ? · Invoice Evidence Lab</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f4ed;color:#142e35;font:16px/1.48 system-ui,"Segoe UI",sans-serif}
+main{width:min(1100px,94%);margin:24px auto 38px}
+header,.line,.sets,.columns,.cases,.readout,.badge{display:flex;align-items:center}
+header{justify-content:space-between;padding:0 2px 14px;border-bottom:1px solid #bdc9c6}
+header strong,.label,.micro{font-size:.76rem;font-weight:750;letter-spacing:.1em;text-transform:uppercase}
+header span{font-size:.84rem}
+h1{font-size:clamp(1.9rem,4vw,2.75rem);line-height:1.09;letter-spacing:-.04em;margin:20px 0 9px}
+h2{font-size:1.16rem;line-height:1.3;margin:0}
+p{margin:0}
+.deck{font-size:1.04rem;max-width:76ch;color:#465d60}
+button,select{font:inherit;color:inherit;min-height:46px;border:1px solid #9aadaa;border-radius:9px;background:white;padding:9px 14px;cursor:pointer}
+button{font-weight:620;font-size:.95rem}
+button:hover{background:#eef5ee}
+button[aria-pressed=true]{color:white;background:#155c54;border-color:#155c54}
+button:focus-visible,select:focus-visible{outline:3px solid #316bcd;outline-offset:3px}
+.cases{gap:8px;flex-wrap:wrap;margin:18px 0}
+.columns{align-items:stretch;gap:18px}
+.inputs,.findings{background:#fff;border:1px solid #d6dedb;border-radius:16px;overflow:hidden;min-width:0}
+.inputs{flex:4;padding:21px}
+.findings{flex:6;display:flex;flex-direction:column}
+.label{color:#52686c}
+.line{justify-content:space-between;margin:16px 0 7px;gap:10px}
+.line label{font-weight:620}
+.line select{font-weight:700;min-width:105px;text-align:center;font-variant-numeric:tabular-nums}
+.sets{gap:5px;height:29px}
+.sets i{flex:1;height:100%;border-radius:4px;background:#167263;display:grid;place-items:center;color:white;font-style:normal;font-weight:800}
+.sets i.rejected{background:repeating-linear-gradient(135deg,#ffe3c4 0 5px,#f8d7b3 5px 8px);color:#733800}
+.readout{gap:20px;margin:18px 0;padding:13px 0;border-top:1px solid #dae3de;border-bottom:1px solid #dae3de}
+.readout div{flex:1;font-size:.91rem}
+.readout strong{display:block;font-size:1.7rem;line-height:1.2;letter-spacing:-.03em}
+.readout div+div{border-left:1px solid #dae3de;padding-left:18px}
+#accepted{color:#155e51}
+#rejected{color:#854409}
+.bill{margin-bottom:0}
+.dark{color:white;background:#123a40;padding:18px 22px}
+.dark .label{color:#b0dbd0}
+.dark h2{font-size:1.32rem;margin:6px 0}
+.dark p{color:#e1f3f0;font-size:.96rem}
+article{padding:16px 22px;border-top:1px solid #dce4e1;flex:1}
+article h2{font-size:1.03rem}
+article p{margin-top:6px;color:#41555b;font-size:.94rem}
+.badge{display:inline-flex;gap:6px;font-size:.8rem;font-weight:700;margin-top:7px;padding:3px 9px;border-radius:6px;color:#79410b;background:#ffecd6}
+.badge[data-code=matched]{color:#12594f;background:#d9f2e8}
+aside,footer{font-size:.89rem;color:#42575c;margin-top:16px}
+aside{padding:13px 16px;border-left:4px solid #67827f;background:#e6ebe7;border-radius:0 9px 9px 0}
+footer{margin:14px 4px 0}
+@media(max-width:790px){main{margin-top:16px;width:92%}.columns{flex-direction:column;gap:12px}.inputs{padding:16px}.cases{display:grid;grid-template-columns:1fr 1fr;gap:6px}.cases button{font-size:.9rem;padding:8px}.cases button:last-child{grid-column:1/-1}header span{font-size:.74rem}.line{margin-top:11px}.readout{margin:13px 0}.dark,article{padding:16px}.deck{font-size:.97rem}}
+</style>
+</head>
+<body><main>
+<header><strong>Invoice Evidence Lab</strong><span>Simulation hors ligne</span></header>
+<h1>Que peut confirmer l’assistant ?</h1>
+<p class="deck">Dix pièces commandées à 1 € chacune, livrées en deux lots. Comparez les trois contrats possibles pour le même montant facturé.</p>
+<div class="cases" role="group" aria-label="Cas de référence">
+<button data-case="6,3,10">Facture de 10 €</button>
+<button data-case="6,3,9">Montant réduit à 9 €</button>
+<button data-case="6,4,10">Tout accepté · 10 €</button>
+</div>
+<div class="columns">
+<section class="inputs" aria-labelledby="rec"><h2 class="label" id="rec">01 · Réception par l’acheteur</h2>
+<div class="line"><label for="a">Lot A · pièces acceptées</label><select id="a"></select></div>
+<div id="lotA" class="sets" aria-hidden="true"></div>
+<div class="line"><label for="b">Lot B · pièces acceptées</label><select id="b"></select></div>
+<div id="lotB" class="sets" aria-hidden="true"></div>
+<div class="readout"><div><strong id="accepted"></strong>Acceptées</div><div><strong id="rejected"></strong>Rejetées</div></div>
+<div class="line bill"><label for="q">Montant facturé</label><select id="q"></select></div>
+<div style="padding-top:16px;margin-top:18px;border-top:1px solid #d6dedb" aria-live="polite">
+<h2 class="label">Faut-il retrouver le contrat ?</h2>
+<p id="need" style="margin-top:7px"></p>
+<p id="why" style="margin-top:7px"></p>
+</div>
+</section>
+<section class="findings" aria-live="polite" aria-atomic="true">
+<div class="dark"><div class="label">02 · Si la cible est inconnue</div><h2 id="summary"></h2><p id="detail"></p></div>
+<article><h2>Facture par ligne</h2><span id="ligne" class="badge"></span><p id="lineNote"></p></article>
+<article><h2>Échéance immédiate</h2><span id="immediate" class="badge"></span><p id="amountNote"></p></article>
+<article><h2>Échéance après acceptation intégrale</h2><span id="on_goods_received" class="badge"></span><p id="triggerNote"></p></article>
+</section>
+</div>
+<aside><strong>La vérification porte sur la facture entière.</strong> Un échec la met en attente dans ce modèle. Un rapprochement réussi ne donne aucune autorisation de paiement. Modifier le montant simule un autre dossier et ne lève aucune retenue existante.</aside>
+<footer>Calcul local inspiré du brouillon UCP nº 1171, révision db524480. Une ligne ou une échéance unique de 100 %, sans facture antérieure, taxe, ajustement ni tolérance. Les pièces non acceptées sont rejetées. Trois hypothèses illustrées, sans prétendre couvrir tous les contrats.</footer>
+<noscript>Activez JavaScript pour comparer les cas ou consultez la fiche LIRE.md.</noscript>
+</main>
+<script>
+"use strict";
+const el=id=>document.getElementById(id);
+const presets=document.querySelectorAll("button[data-case]");
+const labels={matched:"Rapprochement réussi",trigger_occurred:"Condition non remplie",quantity_match:"Quantité dépassée",amount_match:"Montant différent"};
+for(const [id,maximum] of [["a",6],["b",4],["q",10]]){
+  for(let i=(id==="q"?1:0);i<=maximum;i++)el(id).add(new Option(id==="q"?i+" €":i+" / "+maximum,i));
+  el(id).addEventListener("change",render);
+}
+function cases(a,b,q){
+ const n=a+b;
+ const ligne=n===0?"trigger_occurred":q>n?"quantity_match":"matched";
+ const immediate=q===n?"matched":"amount_match";
+ const on_goods_received=n<10?"trigger_occurred":immediate;
+ const all=[ligne,immediate,on_goods_received];
+ const scope=all.every(x=>x===all[0])?"resultat_commun":all.includes("matched")?"issue_variable":"echec_commun_motif_variable";
+ return {ligne,immediate,on_goods_received,scope};
+}
+function lot(id,count,max){
+ const cells=[];
+ for(let i=0;i<max;i++){
+   const cell=document.createElement("i");
+   cell.textContent=i<count?"✓":"×";
+   if(i>=count)cell.className="rejected";
+   cells.push(cell);
+ }
+ el(id).replaceChildren(...cells);
+}
+function render(){
+ const [a,b,q]=["a","b","q"].map(k=>Number(el(k).value));
+ const n=a+b;
+ lot("lotA",a,6);lot("lotB",b,4);
+ el("accepted").textContent=n;
+ el("rejected").textContent=10-n;
+ for(const button of presets)button.setAttribute("aria-pressed",String(button.dataset.case===[a,b,q].join(",")));
+ const z=cases(a,b,q);
+ for(const id of ["ligne","immediate","on_goods_received"]){
+   el(id).dataset.code=z[id];el(id).textContent=labels[z[id]];
+ }
+ el("need").textContent=z.scope==="issue_variable"?"Verdict · information complémentaire nécessaire.":"Verdict · les trois possibilités concordent.";
+ el("why").textContent=z.scope==="resultat_commun"?"Motif · les trois contrôles réussissent.":"Motif · il faut davantage d’information pour donner le résultat exact.";
+ const messages={
+   resultat_commun:["Les trois contrôles concordent","La quantité, le montant et la condition d’acceptation conviennent dans les trois lectures."],
+   issue_variable:["La cible change le résultat","Il faut retrouver ce que facture le fournisseur et, pour une échéance, sa condition de déclenchement."],
+   echec_commun_motif_variable:["La facture reste en attente","Les trois lectures conduisent à une retenue. Pour en donner le motif exact, il faut connaître la cible et sa condition."]
+ };
+ el("summary").dataset.scope=z.scope;
+ [el("summary").textContent,el("detail").textContent]=messages[z.scope];
+ el("lineNote").textContent=n===0?"Aucune pièce acceptée. La condition préalable échoue avant le contrôle de quantité.":
+   "Le fournisseur facture "+q+(q===1?" pièce":" pièces")+" et l’acheteur en accepte "+n+". "+(q>n?"Excédent de "+(q-n)+(q-n===1?" pièce.":" pièces."):"Le prix convenu est respecté.");
+ el("amountNote").textContent="La valeur acceptée est de "+n+" €. La facture de "+q+" € "+(n===q?"correspond à cette valeur.":"s’en écarte de "+Math.abs(n-q)+" €.");
+ el("triggerNote").textContent=n<10?"Acceptation de "+n+" sur 10. La condition échoue avant l’examen du montant.":"Les dix pièces sont acceptées. Le montant attendu est de 10 €.";
+}
+function choose(values){
+ values.forEach((x,i)=>el(["a","b","q"][i]).value=x);
+ render();
+}
+for(const button of presets)button.addEventListener("click",()=>choose(button.dataset.case.split(",")));
+choose([6,3,10]);
+</script></body></html>

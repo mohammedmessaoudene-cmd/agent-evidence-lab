@@ -1,0 +1,57 @@
+{
+  "match": {
+    "break_even_direct_price": "1",
+    "mixed_total_by_direct_price": {
+      "1": "522",
+      "2": "522",
+      "3/2": "522"
+    },
+    "reads": {
+      "adaptive": 522,
+      "direct": 522,
+      "full_first": 804,
+      "line_first": 588
+    },
+    "summaries_by_binary_reads_across_three_targets": {
+      "0": 176,
+      "3": 174
+    },
+    "worst": {
+      "adaptive": 1,
+      "direct": 1,
+      "full_first": 2,
+      "line_first": 2
+    }
+  },
+  "profiles": 1050,
+  "quantity_filter": {
+    "agree": 735,
+    "quantity_only_passes": 315
+  },
+  "reason": {
+    "break_even_direct_price": "1661/1047",
+    "mixed_total_by_direct_price": {
+      "1": "1047",
+      "2": "1661",
+      "3/2": "3015/2"
+    },
+    "reads": {
+      "adaptive": 1661,
+      "direct": 1047,
+      "full_first": 1679,
+      "line_first": 1727
+    },
+    "summaries_by_binary_reads_across_three_targets": {
+      "0": 1,
+      "3": 42,
+      "5": 307
+    },
+    "worst": {
+      "adaptive": 2,
+      "direct": 1,
+      "full_first": 2,
+      "line_first": 2
+    }
+  },
+  "subset_checks": 4900
+}
