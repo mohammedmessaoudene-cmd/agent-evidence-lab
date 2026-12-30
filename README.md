@@ -8,6 +8,10 @@ The useful output is a reproducible case, a test proposal, or a clearly bounded 
 
 [Run 18 offline experiments](collaborations/dot/agent-resource-boundaries/README.md) on shared inventory, human review, robot destinations and electronic test benches. The package includes a French simulator, a dated research agenda and reproducible synthetic results. Python 3.11 with SQLite is sufficient.
 
+## Invoice Evidence Lab
+
+[Compare a verdict with its explanation](collaborations/dot/invoice-evidence-lab/README.md) across 1,050 synthetic invoice profiles. The offline package includes an evidence reader, a French simulator and a comparison of direct and binary contract lookups.
+
 ## Start with a question
 
 | Project | Question and artifact | Main boundary |
