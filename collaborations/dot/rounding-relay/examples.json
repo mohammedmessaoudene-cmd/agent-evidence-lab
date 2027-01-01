@@ -1,0 +1,52 @@
+[
+  {
+    "display": null,
+    "warn": null
+  },
+  {
+    "display": "99.9",
+    "warn": false
+  },
+  {
+    "display": "100.0",
+    "warn": true
+  },
+  {
+    "display": "100.0",
+    "warn": true
+  },
+  {
+    "display": "100.0",
+    "warn": true
+  },
+  {
+    "display": "100.0",
+    "warn": null
+  },
+  {
+    "display": "99.8",
+    "warn": false
+  },
+  {
+    "display": "99.9",
+    "warn": false
+  },
+  {
+    "error": "invalid"
+  },
+  {
+    "display": "0.0",
+    "warn": false
+  },
+  {
+    "display": null,
+    "warn": false
+  },
+  {
+    "display": "100.0",
+    "warn": false
+  },
+  {
+    "error": "invalid"
+  }
+]

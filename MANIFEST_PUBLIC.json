@@ -45,8 +45,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 6996,
-      "sha256": "108489fea15d4896748cbc65613bcda11a7dc43a7f040926e54aada2ab55185a"
+      "bytes": 7283,
+      "sha256": "f36c540fdf076ff59e73e9cadea4c1924a3a12e9c9d9d83dcebadeee2a49a584"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
@@ -312,6 +312,61 @@
       "path": "collaborations/dot/p05-measurement-republication/observed.json",
       "bytes": 1195,
       "sha256": "527affe3677f02759f4111d78f2810c902c3f21c03761a971a0f910abb4cc304"
+    },
+    {
+      "path": "collaborations/dot/rounding-relay/CITATION.cff",
+      "bytes": 546,
+      "sha256": "c5bd3ca3c70c20c787c99931a1b2357d5bd6591c78557f8c0def82974250f83a"
+    },
+    {
+      "path": "collaborations/dot/rounding-relay/LICENSE",
+      "bytes": 1077,
+      "sha256": "a390f19859136be902575ba45cecd9cc667f841e4716eb27999d23e365351297"
+    },
+    {
+      "path": "collaborations/dot/rounding-relay/LIRE.md",
+      "bytes": 2394,
+      "sha256": "d832c65e61821775e30ce50ca1a82350d02819d8b8fcb125ee0b4b6095558548"
+    },
+    {
+      "path": "collaborations/dot/rounding-relay/METHOD.md",
+      "bytes": 4134,
+      "sha256": "1b1a5b2105b60a536665798ffd46aab1d90289261c4fae690f378ebd946ea719"
+    },
+    {
+      "path": "collaborations/dot/rounding-relay/README.md",
+      "bytes": 3426,
+      "sha256": "6e543b412ae81d316155580904633d98961b8c8a5cf2655dc57e0c78941f6c1c"
+    },
+    {
+      "path": "collaborations/dot/rounding-relay/check.py",
+      "bytes": 4564,
+      "sha256": "7875c2cd5525ba0fcc517477baa9eabe31dedfafd70caf7ae0510b5f139e319f"
+    },
+    {
+      "path": "collaborations/dot/rounding-relay/examples.json",
+      "bytes": 612,
+      "sha256": "81b6deea0b08994ac37c76d3b065145b0fdb8fcb5d511ff3a90cfa2e69da581e"
+    },
+    {
+      "path": "collaborations/dot/rounding-relay/examples.tsv",
+      "bytes": 273,
+      "sha256": "500052ebe559f6ac131dff9d2e830df71cfaa57733862a2533b9e8e1fd69fa85"
+    },
+    {
+      "path": "collaborations/dot/rounding-relay/expected.json",
+      "bytes": 1155,
+      "sha256": "95b195c3daa11649c47522730b907b9121df8cc8b9a53d44df83155fbd4f4960"
+    },
+    {
+      "path": "collaborations/dot/rounding-relay/relay.mjs",
+      "bytes": 2532,
+      "sha256": "31d66a52013016ffb6c2d4dd4affb05a93919586a544e86c3795b28e637c14a2"
+    },
+    {
+      "path": "collaborations/dot/rounding-relay/relay.py",
+      "bytes": 2427,
+      "sha256": "f8b0f5bf012a4c9735985a12086b4fa9d860862dac0b5d29686edb1e715a8f28"
     },
     {
       "path": "collaborations/open-evidence-lab/p04-execution-billing/.gitattributes",
