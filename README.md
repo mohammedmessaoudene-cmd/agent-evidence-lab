@@ -12,6 +12,10 @@ The useful output is a reproducible case, a test proposal, or a clearly bounded 
 
 [Compare a verdict with its explanation](collaborations/dot/invoice-evidence-lab/README.md) across 1,050 synthetic invoice profiles. The offline package includes an evidence reader, a French simulator and a comparison of direct and binary contract lookups.
 
+## Rounding Relay
+
+[Check a percentage caption](collaborations/dot/rounding-relay/README.md) before rounding an already rounded value. The Python and JavaScript readers test when a caption or warning requires the original data. Includes an offline comparison across two rounding rules.
+
 ## Start with a question
 
 | Project | Question and artifact | Main boundary |

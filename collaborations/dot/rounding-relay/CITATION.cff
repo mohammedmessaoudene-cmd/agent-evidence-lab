@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the release used in your experiment."
+title: "Rounding Relay — Testing Percentage Captions Across Two Rounding Steps"
+type: software
+authors:
+  - family-names: "Messaoudene"
+    given-names: "Mohammed"
+    orcid: "https://orcid.org/0009-0007-4665-2548"
+version: "1.0.0"
+date-released: 2027-01-01
+license: MIT
+repository-code: "https://github.com/mohammedmessaoudene-cmd/agent-evidence-lab"
+url: "https://github.com/mohammedmessaoudene-cmd/agent-evidence-lab/tree/main/collaborations/dot/rounding-relay"

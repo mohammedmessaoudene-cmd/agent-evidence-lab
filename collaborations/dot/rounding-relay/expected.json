@@ -1,0 +1,44 @@
+{
+  "examples": 13,
+  "invalid_cases": 18,
+  "up": {
+    "sources": 100001,
+    "double_rounding_changes": 5000,
+    "false_passages_to_100": 5,
+    "with_basis": {
+      "observations": 20002,
+      "display_uncertain_groups": 1000,
+      "display_uncertain_sources": 9000,
+      "warn_uncertain_groups": 1,
+      "warn_uncertain_sources": 9
+    },
+    "without_basis": {
+      "observations": 10001,
+      "display_uncertain_groups": 1000,
+      "display_uncertain_sources": 10000,
+      "warn_uncertain_groups": 2,
+      "warn_uncertain_sources": 16
+    },
+    "records_per_reader": 130004
+  },
+  "even": {
+    "sources": 100001,
+    "double_rounding_changes": 4000,
+    "false_passages_to_100": 4,
+    "with_basis": {
+      "observations": 20002,
+      "display_uncertain_groups": 1000,
+      "display_uncertain_sources": 8000,
+      "warn_uncertain_groups": 1,
+      "warn_uncertain_sources": 8
+    },
+    "without_basis": {
+      "observations": 10001,
+      "display_uncertain_groups": 1000,
+      "display_uncertain_sources": 9000,
+      "warn_uncertain_groups": 2,
+      "warn_uncertain_sources": 15
+    },
+    "records_per_reader": 130004
+  }
+}
