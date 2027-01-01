@@ -1,0 +1,6 @@
+[{"snapshot":"s","ids":["A","B"],"end":false},{"snapshot":"s","ids":["A","C"],"end":false}]
+[{"snapshot":"s","ids":["B","A"],"end":false},{"snapshot":"s","ids":["C","A"],"end":false}]
+[{"snapshot":"s","ids":["B","A","C"],"end":true},{"snapshot":"s","ids":["C","A","B"],"end":true}]
+[{"snapshot":"old","ids":["A"],"end":true},{"snapshot":"new","ids":["B"],"end":true}]
+[{"snapshot":"s","ids":[],"end":true},{"snapshot":"s","ids":[],"end":true}]
+[{"snapshot":"s","ids":["A","A"],"end":true},{"snapshot":"s","ids":[],"end":true}]

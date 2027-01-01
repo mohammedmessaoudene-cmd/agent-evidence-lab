@@ -1,0 +1,567 @@
+{
+  "corpus_sha256": "80af54b8ed50a1b92da58978371f98e7abde4257acddab8a6fb4a89a28525aa1",
+  "python": "3.11.9",
+  "queries": [
+    {
+      "changed": false,
+      "delivered": 4,
+      "lengths": [
+        40,
+        40
+      ],
+      "pages": 42,
+      "query": "class classes",
+      "read": 2,
+      "rows": 80,
+      "ties": false
+    },
+    {
+      "changed": false,
+      "delivered": 4,
+      "lengths": [
+        44,
+        44
+      ],
+      "pages": 46,
+      "query": "function functions",
+      "read": 2,
+      "rows": 88,
+      "ties": false
+    },
+    {
+      "changed": false,
+      "delivered": 4,
+      "lengths": [
+        36,
+        51
+      ],
+      "pages": 45,
+      "query": "return yield",
+      "read": 2,
+      "rows": 87,
+      "ties": false
+    },
+    {
+      "changed": false,
+      "delivered": 4,
+      "lengths": [
+        18,
+        40
+      ],
+      "pages": 31,
+      "query": "yield generator",
+      "read": 2,
+      "rows": 58,
+      "ties": false
+    },
+    {
+      "changed": false,
+      "delivered": 4,
+      "lengths": [
+        7,
+        7
+      ],
+      "pages": 8,
+      "query": "async await",
+      "read": 2,
+      "rows": 14,
+      "ties": false
+    },
+    {
+      "changed": false,
+      "delivered": 4,
+      "lengths": [
+        21,
+        45
+      ],
+      "pages": 34,
+      "query": "raise exceptions",
+      "read": 2,
+      "rows": 66,
+      "ties": false
+    },
+    {
+      "changed": false,
+      "delivered": 4,
+      "lengths": [
+        57,
+        57
+      ],
+      "pages": 58,
+      "query": "with context",
+      "read": 2,
+      "rows": 114,
+      "ties": false
+    },
+    {
+      "changed": false,
+      "delivered": 4,
+      "lengths": [
+        12,
+        18
+      ],
+      "pages": 17,
+      "query": "iterator iteration",
+      "read": 2,
+      "rows": 30,
+      "ties": false
+    },
+    {
+      "changed": false,
+      "delivered": 4,
+      "lengths": [
+        27,
+        29
+      ],
+      "pages": 29,
+      "query": "string bytes",
+      "read": 2,
+      "rows": 56,
+      "ties": false
+    },
+    {
+      "changed": false,
+      "delivered": 4,
+      "lengths": [
+        41,
+        44
+      ],
+      "pages": 44,
+      "query": "list tuple",
+      "read": 2,
+      "rows": 85,
+      "ties": false
+    },
+    {
+      "changed": false,
+      "delivered": 4,
+      "lengths": [
+        31,
+        33
+      ],
+      "pages": 33,
+      "query": "tuple dictionary",
+      "read": 2,
+      "rows": 64,
+      "ties": false
+    },
+    {
+      "changed": false,
+      "delivered": 4,
+      "lengths": [
+        25,
+        28
+      ],
+      "pages": 28,
+      "query": "sequence mapping",
+      "read": 2,
+      "rows": 53,
+      "ties": true
+    },
+    {
+      "changed": false,
+      "delivered": 4,
+      "lengths": [
+        16,
+        32
+      ],
+      "pages": 26,
+      "query": "import modules",
+      "read": 2,
+      "rows": 48,
+      "ties": true
+    },
+    {
+      "changed": false,
+      "delivered": 4,
+      "lengths": [
+        25,
+        25
+      ],
+      "pages": 26,
+      "query": "package module",
+      "read": 2,
+      "rows": 50,
+      "ties": false
+    },
+    {
+      "changed": false,
+      "delivered": 4,
+      "lengths": [
+        41,
+        49
+      ],
+      "pages": 46,
+      "query": "method attributes",
+      "read": 2,
+      "rows": 90,
+      "ties": false
+    },
+    {
+      "changed": false,
+      "delivered": 4,
+      "lengths": [
+        23,
+        39
+      ],
+      "pages": 32,
+      "query": "operator comparison",
+      "read": 2,
+      "rows": 62,
+      "ties": false
+    },
+    {
+      "changed": false,
+      "delivered": 4,
+      "lengths": [
+        34,
+        45
+      ],
+      "pages": 41,
+      "query": "assignment expressions",
+      "read": 2,
+      "rows": 79,
+      "ties": false
+    },
+    {
+      "changed": false,
+      "delivered": 4,
+      "lengths": [
+        39,
+        39
+      ],
+      "pages": 40,
+      "query": "statement statements",
+      "read": 2,
+      "rows": 78,
+      "ties": false
+    },
+    {
+      "changed": false,
+      "delivered": 4,
+      "lengths": [
+        12,
+        18
+      ],
+      "pages": 17,
+      "query": "loop continue",
+      "read": 2,
+      "rows": 30,
+      "ties": false
+    },
+    {
+      "changed": false,
+      "delivered": 4,
+      "lengths": [
+        24,
+        26
+      ],
+      "pages": 27,
+      "query": "break while",
+      "read": 2,
+      "rows": 50,
+      "ties": false
+    },
+    {
+      "changed": false,
+      "delivered": 4,
+      "lengths": [
+        19,
+        21
+      ],
+      "pages": 21,
+      "query": "try finally",
+      "read": 2,
+      "rows": 40,
+      "ties": false
+    },
+    {
+      "changed": false,
+      "delivered": 4,
+      "lengths": [
+        35,
+        36
+      ],
+      "pages": 37,
+      "query": "except exception",
+      "read": 2,
+      "rows": 71,
+      "ties": false
+    },
+    {
+      "changed": false,
+      "delivered": 4,
+      "lengths": [
+        30,
+        34
+      ],
+      "pages": 34,
+      "query": "scope name",
+      "read": 2,
+      "rows": 64,
+      "ties": false
+    },
+    {
+      "changed": false,
+      "delivered": 4,
+      "lengths": [
+        54,
+        59
+      ],
+      "pages": 58,
+      "query": "object types",
+      "read": 2,
+      "rows": 113,
+      "ties": false
+    },
+    {
+      "changed": false,
+      "delivered": 4,
+      "lengths": [
+        17,
+        17
+      ],
+      "pages": 18,
+      "query": "mutable immutable",
+      "read": 2,
+      "rows": 34,
+      "ties": false
+    },
+    {
+      "changed": false,
+      "delivered": 4,
+      "lengths": [
+        31,
+        39
+      ],
+      "pages": 36,
+      "query": "parameter arguments",
+      "read": 2,
+      "rows": 70,
+      "ties": false
+    },
+    {
+      "changed": true,
+      "delivered": 12,
+      "lengths": [
+        41,
+        47
+      ],
+      "pages": 45,
+      "query": "expression evaluation",
+      "read": 6,
+      "rows": 88,
+      "ties": false
+    },
+    {
+      "changed": false,
+      "delivered": 4,
+      "lengths": [
+        13,
+        27
+      ],
+      "pages": 21,
+      "query": "generator comprehension",
+      "read": 2,
+      "rows": 40,
+      "ties": false
+    },
+    {
+      "changed": false,
+      "delivered": 4,
+      "lengths": [
+        14,
+        14
+      ],
+      "pages": 16,
+      "query": "slice slicing",
+      "read": 2,
+      "rows": 28,
+      "ties": false
+    },
+    {
+      "changed": false,
+      "delivered": 4,
+      "lengths": [
+        16,
+        24
+      ],
+      "pages": 22,
+      "query": "index indices",
+      "read": 2,
+      "rows": 40,
+      "ties": false
+    },
+    {
+      "changed": false,
+      "delivered": 4,
+      "lengths": [
+        20,
+        20
+      ],
+      "pages": 22,
+      "query": "order sorting",
+      "read": 2,
+      "rows": 40,
+      "ties": false
+    },
+    {
+      "changed": false,
+      "delivered": 4,
+      "lengths": [
+        24,
+        27
+      ],
+      "pages": 27,
+      "query": "dictionary keys",
+      "read": 2,
+      "rows": 51,
+      "ties": false
+    },
+    {
+      "changed": false,
+      "delivered": 4,
+      "lengths": [
+        22,
+        34
+      ],
+      "pages": 30,
+      "query": "numbers integers",
+      "read": 2,
+      "rows": 56,
+      "ties": false
+    },
+    {
+      "changed": true,
+      "delivered": 8,
+      "lengths": [
+        19,
+        22
+      ],
+      "pages": 22,
+      "query": "float numeric",
+      "read": 4,
+      "rows": 41,
+      "ties": false
+    },
+    {
+      "changed": true,
+      "delivered": 8,
+      "lengths": [
+        14,
+        15
+      ],
+      "pages": 16,
+      "query": "file open",
+      "read": 4,
+      "rows": 29,
+      "ties": false
+    },
+    {
+      "changed": false,
+      "delivered": 4,
+      "lengths": [
+        28,
+        33
+      ],
+      "pages": 32,
+      "query": "attribute access",
+      "read": 2,
+      "rows": 61,
+      "ties": false
+    },
+    {
+      "changed": false,
+      "delivered": 4,
+      "lengths": [
+        24,
+        37
+      ],
+      "pages": 32,
+      "query": "call callable",
+      "read": 2,
+      "rows": 61,
+      "ties": true
+    },
+    {
+      "changed": true,
+      "delivered": 12,
+      "lengths": [
+        28,
+        31
+      ],
+      "pages": 31,
+      "query": "syntax errors",
+      "read": 6,
+      "rows": 59,
+      "ties": false
+    },
+    {
+      "changed": false,
+      "delivered": 4,
+      "lengths": [
+        23,
+        23
+      ],
+      "pages": 24,
+      "query": "true false",
+      "read": 2,
+      "rows": 46,
+      "ties": false
+    },
+    {
+      "changed": false,
+      "delivered": 4,
+      "lengths": [
+        9,
+        11
+      ],
+      "pages": 11,
+      "query": "unicode character",
+      "read": 2,
+      "rows": 20,
+      "ties": false
+    }
+  ],
+  "snapshots": {
+    "one_transaction": {
+      "checked": {
+        "state": "complete",
+        "top": [
+          "old"
+        ]
+      },
+      "unchecked": [
+        "old"
+      ]
+    },
+    "two_transactions": {
+      "checked": {
+        "state": "restart"
+      },
+      "unchecked": [
+        "new",
+        "old"
+      ]
+    }
+  },
+  "sqlite": "3.45.1",
+  "tests": {
+    "lists": 16,
+    "prefix_checks": {
+      "complete": 1471,
+      "more": 2754
+    },
+    "rejected": 15
+  },
+  "topics": 79,
+  "totals": {
+    "changed": 4,
+    "delivered": 184,
+    "early": 40,
+    "pages": 1225,
+    "read": 92,
+    "rows": 2334,
+    "ties": 3
+  }
+}

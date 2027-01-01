@@ -16,6 +16,10 @@ The useful output is a reproducible case, a test proposal, or a clearly bounded 
 
 [Check a percentage caption](collaborations/dot/rounding-relay/README.md) before rounding an already rounded value. The Python and JavaScript readers test when a caption or warning requires the original data. Includes an offline comparison across two rounding rules.
 
+## Rank Window Check
+
+[Check whether two partial rankings determine all first-place ties](collaborations/dot/rank-window-check/README.md). Test a stopping rule on two local SQLite search indexes and see why mixing snapshots can create a tie.
+
 ## Start with a question
 
 | Project | Question and artifact | Main boundary |
