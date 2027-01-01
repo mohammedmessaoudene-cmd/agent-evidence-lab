@@ -45,8 +45,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 7526,
-      "sha256": "8112f37266b3dbf8a924bf090bbc31d749e858bb9a28ab9495a0c58330ab0421"
+      "bytes": 7761,
+      "sha256": "48d7380df2c8431fb256030758aea7d880693ddb258bb4cbe95243e6a86937eb"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
@@ -367,6 +367,76 @@
       "path": "collaborations/dot/rank-window-check/window.py",
       "bytes": 2610,
       "sha256": "298df61cdc05e57dd6c62283298ad2f2c4fb8c366ac178d3e882150da0119346"
+    },
+    {
+      "path": "collaborations/dot/read-overlap-lab/CITATION.cff",
+      "bytes": 543,
+      "sha256": "7a614d650d8d6fcbdd56543deb82159e31412a3d938fa5891eb439989142a2bd"
+    },
+    {
+      "path": "collaborations/dot/read-overlap-lab/LICENSE",
+      "bytes": 1077,
+      "sha256": "a390f19859136be902575ba45cecd9cc667f841e4716eb27999d23e365351297"
+    },
+    {
+      "path": "collaborations/dot/read-overlap-lab/LIRE.md",
+      "bytes": 3351,
+      "sha256": "c3d2b34e1718929c387679301458a6f73c7516bd4170513e5fa7ead79beca90a"
+    },
+    {
+      "path": "collaborations/dot/read-overlap-lab/METHOD.md",
+      "bytes": 7869,
+      "sha256": "b0071c939e0a11c1c32129d2e292cefacf376edb13bc03d0f5f5ead2cf51c972"
+    },
+    {
+      "path": "collaborations/dot/read-overlap-lab/README.md",
+      "bytes": 3800,
+      "sha256": "c31bdd254d320c2b5be51330e22c2a4821764e2753261fb4b97ccedeeed4f594"
+    },
+    {
+      "path": "collaborations/dot/read-overlap-lab/answers.jsonl",
+      "bytes": 272,
+      "sha256": "014a84a90a34c6566f66d9661332f21001aa801a1f943b7ba32e233f991597c5"
+    },
+    {
+      "path": "collaborations/dot/read-overlap-lab/check.py",
+      "bytes": 1162,
+      "sha256": "f2a097a0ea983dcd0a2221ca25325a43cf6b2347a88f442b066913a28ae86b3e"
+    },
+    {
+      "path": "collaborations/dot/read-overlap-lab/examples.jsonl",
+      "bytes": 2392,
+      "sha256": "00d3e5f3fbbc3047d4ef939f784e4fa45d0e1659a988a5b073afed625542d17b"
+    },
+    {
+      "path": "collaborations/dot/read-overlap-lab/expected.json",
+      "bytes": 3391,
+      "sha256": "db811e94ba8a2c65fd54a7871f57b0a48201b4ad6129de40ed9d9a17662dbef9"
+    },
+    {
+      "path": "collaborations/dot/read-overlap-lab/lab.py",
+      "bytes": 9629,
+      "sha256": "f9604a40ae866edd01e9ea7e82057b4a80f0549a49e579de5dd25966e8120625"
+    },
+    {
+      "path": "collaborations/dot/read-overlap-lab/overlap.py",
+      "bytes": 2498,
+      "sha256": "9253e6864b315ea9cc5c62e5bad055c5ad8fbe7229b59730b1f173dfbe49c099"
+    },
+    {
+      "path": "collaborations/dot/read-overlap-lab/retry-results.json",
+      "bytes": 816,
+      "sha256": "4278106cbb27209c9146ffbf1ae4a36a6cfeac8b1b755f14b76999a26d0cce88"
+    },
+    {
+      "path": "collaborations/dot/read-overlap-lab/retry.py",
+      "bytes": 3418,
+      "sha256": "c5a42a3fd8a3aefc8c210209758d093bb182b284f4709232afa50009b8c83e21"
+    },
+    {
+      "path": "collaborations/dot/read-overlap-lab/service.py",
+      "bytes": 1294,
+      "sha256": "575394c1bd08b6555a931206a57e7757a1343142355b71cd82d474b929a02767"
     },
     {
       "path": "collaborations/dot/rounding-relay/CITATION.cff",

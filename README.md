@@ -20,6 +20,10 @@ The useful output is a reproducible case, a test proposal, or a clearly bounded 
 
 [Check whether two partial rankings determine all first-place ties](collaborations/dot/rank-window-check/README.md). Test a stopping rule on two local SQLite search indexes and see why mixing snapshots can create a tie.
 
+## Read Overlap Lab
+
+[Check whether two observations held at the same time](collaborations/dot/read-overlap-lab/README.md). Run two local SQLite services, compare read schedules and test when a later answer changes the original pair.
+
 ## Start with a question
 
 | Project | Question and artifact | Main boundary |
