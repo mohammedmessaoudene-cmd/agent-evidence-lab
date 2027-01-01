@@ -1,0 +1,54 @@
+{
+  "five": {
+    "at_A2": 402,
+    "at_B1": 522,
+    "cases": 1792,
+    "changed_from_initial": 240,
+    "different_at_delivery": 699,
+    "example": {
+      "at": "A2",
+      "gaps": [
+        "",
+        "A",
+        "",
+        "AAAA"
+      ],
+      "initial": [
+        "0",
+        "0"
+      ],
+      "replacement": [
+        "1",
+        "0"
+      ]
+    },
+    "reads": 6646,
+    "unknown": 868
+  },
+  "zero_to_four": {
+    "at_A2": 204,
+    "at_B1": 303,
+    "cases": 769,
+    "changed_from_initial": 132,
+    "different_at_delivery": 326,
+    "example": {
+      "at": "A2",
+      "gaps": [
+        "A",
+        "",
+        "",
+        ""
+      ],
+      "initial": [
+        "0",
+        "0"
+      ],
+      "replacement": [
+        "1",
+        "0"
+      ]
+    },
+    "reads": 2773,
+    "unknown": 262
+  }
+}

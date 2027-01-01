@@ -1,0 +1,209 @@
+{
+  "cases": 769,
+  "controls": {
+    "declared_cache": {
+      "reason": "contract",
+      "state": "unknown"
+    },
+    "hidden_epoch_reuse": {
+      "at": "middle_read",
+      "pair": [
+        "0",
+        "1"
+      ],
+      "state": "coexisted"
+    },
+    "hidden_stale_cache": {
+      "at": "middle_read",
+      "pair": [
+        "0",
+        "1"
+      ],
+      "state": "coexisted"
+    },
+    "other_controls": 15,
+    "restart": {
+      "reason": "epoch",
+      "state": "unknown"
+    }
+  },
+  "metrics": {
+    "AAB": {
+      "abstained": 0,
+      "accepted": 769,
+      "changed_by_delivery": 524,
+      "missed_existing": 0,
+      "never_coexisted": 33,
+      "reads_per_case": 3,
+      "wrong_at_B": 209
+    },
+    "AB": {
+      "abstained": 0,
+      "accepted": 769,
+      "changed_by_delivery": 524,
+      "missed_existing": 0,
+      "never_coexisted": 33,
+      "reads_per_case": 2,
+      "wrong_at_B": 209
+    },
+    "ABAB_revision": {
+      "abstained": 670,
+      "accepted": 99,
+      "changed_by_delivery": 66,
+      "missed_existing": 649,
+      "never_coexisted": 0,
+      "reads_per_case": 4,
+      "wrong_at_B": 0
+    },
+    "ABA_revision": {
+      "abstained": 466,
+      "accepted": 303,
+      "changed_by_delivery": 206,
+      "missed_existing": 440,
+      "never_coexisted": 0,
+      "reads_per_case": 3,
+      "wrong_at_B": 0
+    },
+    "ABA_value": {
+      "abstained": 320,
+      "accepted": 449,
+      "changed_by_delivery": 288,
+      "missed_existing": 295,
+      "never_coexisted": 1,
+      "reads_per_case": 3,
+      "wrong_at_B": 49
+    },
+    "common": {
+      "abstained": 0,
+      "accepted": 769,
+      "changed_by_delivery": 534,
+      "missed_existing": 0,
+      "never_coexisted": 0,
+      "reads_per_case": 1,
+      "wrong_at_B": 0
+    }
+  },
+  "three_only": 204,
+  "witnesses": {
+    "AB|BA||": {
+      "at_B": [
+        1,
+        1
+      ],
+      "at_delivery": [
+        0,
+        0
+      ],
+      "decision": "unknown",
+      "double": false,
+      "states": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "values": [
+        "0",
+        "1",
+        "0"
+      ]
+    },
+    "B|||": {
+      "at_B": [
+        0,
+        1
+      ],
+      "at_delivery": [
+        0,
+        1
+      ],
+      "decision": "coexisted",
+      "double": true,
+      "states": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "values": [
+        "0",
+        "1",
+        "0"
+      ]
+    },
+    "||B|": {
+      "at_B": [
+        0,
+        0
+      ],
+      "at_delivery": [
+        0,
+        1
+      ],
+      "decision": "coexisted",
+      "double": false,
+      "states": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "values": [
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    "|||B": {
+      "at_B": [
+        0,
+        0
+      ],
+      "at_delivery": [
+        0,
+        1
+      ],
+      "decision": "coexisted",
+      "double": true,
+      "states": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "values": [
+        "0",
+        "0",
+        "0"
+      ]
+    }
+  }
+}
