@@ -1,0 +1,6 @@
+{"state":"complete","top":["A"]}
+{"state":"more"}
+{"state":"complete","top":["B","C"]}
+{"state":"restart"}
+{"state":"complete","top":[]}
+{"state":"invalid"}
